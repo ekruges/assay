@@ -1,0 +1,25 @@
+{
+ "as_of": "2026-10-31",
+ "graded": 2196,
+ "rescans": 209,
+ "last_run": {
+  "as_of": "2026-10-31",
+  "started": "2026-10-31T07:04:11Z",
+  "finished": "2026-10-31T07:15:34Z",
+  "seconds": 683,
+  "tickers": 10423,
+  "eligible": 3522,
+  "graded": 2196,
+  "letters": {
+   "A": 481,
+   "B": 430,
+   "C": 434,
+   "D": 450,
+   "E": 401
+  },
+  "letter_changes": 39,
+  "verified": true,
+  "failed": false,
+  "log": "logs/2026-10-31.log"
+ }
+}
