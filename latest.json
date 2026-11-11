@@ -1,25 +1,25 @@
 {
- "as_of": "2026-11-10",
- "graded": 2192,
- "rescans": 218,
+ "as_of": "2026-11-11",
+ "graded": 2193,
+ "rescans": 219,
  "last_run": {
-  "as_of": "2026-11-10",
-  "started": "2026-11-10T08:00:31Z",
-  "finished": "2026-11-10T08:11:43Z",
-  "seconds": 672,
-  "tickers": 10414,
-  "eligible": 3520,
-  "graded": 2192,
+  "as_of": "2026-11-11",
+  "started": "2026-11-11T08:03:31Z",
+  "finished": "2026-11-11T08:14:17Z",
+  "seconds": 646,
+  "tickers": 10405,
+  "eligible": 3521,
+  "graded": 2193,
   "letters": {
    "A": 481,
-   "B": 427,
+   "B": 428,
    "C": 435,
-   "D": 449,
-   "E": 400
+   "D": 448,
+   "E": 401
   },
-  "letter_changes": 47,
+  "letter_changes": 52,
   "verified": true,
   "failed": false,
-  "log": "logs/2026-11-10.log"
+  "log": "logs/2026-11-11.log"
  }
 }
