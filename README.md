@@ -4,6 +4,7 @@ One record per nightly scan, fetched from https://ezrakruger.cc/assay/ after eac
 
 | Scan | Graded | A | B | C | D | E | Letters changed | Verified | Minutes |
 |---|---:|---:|---:|---:|---:|---:|---:|---|---:|
+| 2026-11-14 | 2188 | 479 | 429 | 433 | 452 | 395 | 60 | yes | 12 |
 | 2026-11-13 | 2193 | 481 | 428 | 436 | 450 | 398 | 45 | yes | 12 |
 | 2026-11-12 | 2193 | 481 | 428 | 435 | 448 | 401 | 13 | yes | 12 |
 | 2026-11-11 | 2193 | 481 | 428 | 435 | 448 | 401 | 52 | yes | 11 |
