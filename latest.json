@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "graded": 1987,
- "rescans": 264,
+ "rescans": 265,
  "last_run": {
-  "as_of": "2026-12-26",
-  "started": "2026-12-26T08:03:22Z",
-  "finished": "2026-12-26T08:12:09Z",
-  "seconds": 527,
+  "as_of": "2026-12-27",
+  "started": "2026-12-27T08:04:22Z",
+  "finished": "2026-12-27T08:12:37Z",
+  "seconds": 495,
   "tickers": 10317,
   "eligible": 3172,
   "graded": 1987,
@@ -20,6 +20,6 @@
   "letter_changes": 0,
   "verified": true,
   "failed": false,
-  "log": "logs/2026-12-26.log"
+  "log": "logs/2026-12-27.log"
  }
 }
